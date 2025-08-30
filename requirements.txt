@@ -1,0 +1,5 @@
+os
+colorama
+
+
+telegram chanel : @ir_blackcode
